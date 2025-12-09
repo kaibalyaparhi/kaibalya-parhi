@@ -1,0 +1,55 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+.venv/
+ENV/
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+
+# PyInstaller
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# pytest
+.pytest_cache/
+
+# Jupyter runtime
+jupyter_runtime/
+
+# Logs
+*.log
+
+# OneDrive temporary files
+~$*
+
+# Sensitive
+.env
+secrets.json
